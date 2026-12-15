@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#f8f4ef" />
+  <title>For Lakshmi Priya — A Little Birthday World</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="wordmark" href="#home">a little something <span>✳</span></a>
+    <button class="music-toggle" id="musicToggle" aria-label="Toggle ambient music">♫ <span>Sound off</span></button>
+  </header>
+
+  <main>
+    <section class="hero section hero-editorial" id="home">
+      <div class="hero-layout">
+        <div class="hero-content">
+          <div class="eyebrow"><span class="eyebrow-line"></span> MADE WITH LOVE, JUST FOR YOU</div>
+          <p class="hero-kicker">To my CEO,</p>
+          <h1>Happy Birthday,<br><em>Lakshmi Priya.</em></h1>
+          <p class="hero-copy">Sending you a little birthday love all the way from Tirupur! just to celebrate you and make you smile. ❤️</p>
+          <button class="primary-button" id="beginButton">Enter your little surprise <span>↗</span></button>
+        </div>
+        <figure class="hero-portrait">
+          <img src="images/hero/lakshmi-hero.webp" alt="A black and white portrait of Lakshmi Priya" fetchpriority="high">
+          <figcaption><span>A LITTLE PIECE OF HER STORY</span><span>19 NOVEMBER</span></figcaption>
+          <div class="hero-stamp">19<br><small>NOV</small></div>
+        </figure>
+      </div>
+      <div class="scroll-note"><span class="scroll-line"></span> TAKE YOUR TIME · THERE'S MORE</div>
+    </section>
+
+    <section class="intro section reveal" id="hello">
+      <p class="section-label">01 — A NOTE BEFORE WE BEGIN</p>
+      <div class="intro-grid">
+        <h2>Some people make<br>ordinary days feel <em>special.</em></h2>
+        <div class="intro-text">
+          <p>And then there's you. Your laughter, your little quirks, your kindness, and all the moments that become memories without us even noticing.</p>
+          <p>Today is all about celebrating you. So, here's a tiny birthday adventure. Ready?</p>
+          <span class="signature">— Your forever friend ♡</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="gift-section section reveal" id="gift">
+      <p class="section-label">02 — SOMETHING FOR YOU</p>
+      <h2>A little gift,<br><em>wrapped in a click.</em></h2>
+      <p class="muted">No guessing. Just tap the box.</p>
+      <button class="gift-wrap" id="giftButton" aria-label="Open birthday gift">
+        <span class="gift-spark spark-a">✧</span><span class="gift-spark spark-b">✦</span>
+        <span class="gift-box"><span class="gift-lid"></span><span class="gift-ribbon"></span><span class="gift-bow">♡</span></span>
+        <span class="gift-caption">TAP TO OPEN</span>
+      </button>
+      <p class="gift-message" id="giftMessage" aria-live="polite">Surprise! You deserve all the beautiful things life has to offer. ♡</p>
+    </section>
+
+    <section class="memories section reveal" id="memories">
+      <p class="section-label">03 — THE CHAPTERS THAT MADE YOU</p>
+      <div class="section-heading-row">
+        <h2>A life full of <em>little stories.</em></h2>
+        <p class="muted">Choose a chapter to open its collection of photographs.</p>
+      </div>
+      <div class="memory-grid album-grid">
+        <button class="memory-card album-card card-one" data-album="childhood" aria-label="Open Childhood album">
+          <span class="album-cover"><img src="images/childhood/cover.webp" alt="" loading="lazy"><span class="album-symbol">✳</span></span>
+          <span class="memory-number">CHAPTER 01</span><strong>Childhood</strong><small>Little beginnings, endless wonder ↗</small>
+        </button>
+        <button class="memory-card album-card card-two" data-album="special-movements" aria-label="Open Special Movements album">
+          <span class="album-cover"><img src="images/special-movements/cover.webp" alt="" loading="lazy"><span class="album-symbol">☼</span></span>
+          <span class="memory-number">CHAPTER 02</span><strong>Special Movements</strong><small>Little moments worth remembering ↗</small>
+        </button>
+        <button class="memory-card album-card card-three" data-album="college" aria-label="Open College life album">
+          <span class="album-cover"><img src="images/college/cover.webp" alt="" loading="lazy"><span class="album-symbol">✧</span></span>
+          <span class="memory-number">CHAPTER 03</span><strong>College life</strong><small>The days of becoming yourself ↗</small>
+        </button>
+        <button class="memory-card album-card card-four" data-album="uk" aria-label="Open UK life album">
+          <span class="album-cover"><img src="images/uk/cover.webp" alt="" loading="lazy"><span class="album-symbol">⌁</span></span>
+          <span class="memory-number">CHAPTER 04</span><strong>UK life</strong><small>A brave new chapter abroad ↗</small>
+        </button>
+        <button class="memory-card album-card card-five" data-album="adventures" aria-label="Open Adventures album">
+          <span class="album-cover"><img src="images/adventures/cover.webp" alt="" loading="lazy"><span class="album-symbol">✦</span></span>
+          <span class="memory-number">CHAPTER 05</span><strong>Adventures</strong><small>Places, people and stories in between ↗</small>
+        </button>
+        <button class="memory-card album-card card-six" data-album="achievements" aria-label="Open Achievements album">
+          <span class="album-cover"><img src="images/achievements/cover.webp" alt="" loading="lazy"><span class="album-symbol">♡</span></span>
+          <span class="memory-number">CHAPTER 06</span><strong>Achievements</strong><small>Every step worth celebrating ↗</small>
+        </button>
+      </div>
+      <p class="memory-hint">Tap a chapter to browse its photographs.<code>images</code>.</p>
+    </section>
+
+    
+    
+    <section class="life-journey section" id="journey">
+      <p class="section-label">04 — HER JOURNEY, HER STORY</p>
+      <h2 class="journey-title">A life full of little <em>beautiful chapters.</em></h2>
+      <p class="journey-intro">From the tiniest beginnings to the biggest dreams — every chapter made her who she is today.</p>
+
+      <div class="life-timeline">
+        <article class="life-milestone">
+          <span class="timeline-dot"></span>
+          <div class="timeline-year">19 NOVEMBER 1999 · THE BEGINNING</div>
+          <div class="timeline-copy"><h3>The day a beautiful little soul arrived</h3><p>Once upon a time, a tiny baby girl came into this world — and her story began.</p></div>
+          <div class="timeline-photo timeline-photo-baby"><img src="images/childhood/baby-new.webp" alt="Lakshmi Priya as a baby in a traditional maroon outfit" loading="lazy"></div>
+        </article>
+
+        <article class="life-milestone">
+          <span class="timeline-dot"></span>
+          <div class="timeline-year">HER FIRST HOME · MOTHER'S LOVE</div>
+          <div class="timeline-copy"><h3>Safe in her mother's arms</h3><p>Before she could walk, she was carried through the world with all the love a mother could give.</p></div>
+          <div class="timeline-photo"><img src="images/childhood/photo-08.webp" alt="Her mother holding her as a little child" loading="lazy"></div>
+        </article>
+
+        <article class="life-milestone">
+          <span class="timeline-dot"></span>
+          <div class="timeline-year">FAMILY · HER FIRST TEAM</div>
+          <div class="timeline-copy"><h3>Dad, Mom and her big sister</h3><p>The people who were there from the very beginning — her first home, first cheerleaders and forever family.</p></div>
+          <div class="timeline-photo-strip">
+            <img src="images/childhood/family-with-parents-and-sister.webp" alt="Lakshmi with her parents and elder sister" loading="lazy">
+            <img src="images/childhood/sisters-together.webp" alt="Lakshmi with her elder sister" loading="lazy">
+            <img src="images/childhood/family-snow-trip2.jpg" alt="A family trip memory" loading="lazy">
+          </div>
+        </article>
+
+        <article class="life-milestone">
+          <span class="timeline-dot"></span>
+          <div class="timeline-year">CHILDHOOD · THE DANCING YEARS</div>
+          <div class="timeline-copy"><h3>Always ready for a little performance</h3><p>Music, movement, stage moments and the joy of dancing — a little star was already finding her rhythm.</p></div>
+          <div class="timeline-photo-strip">
+            <img src="images/childhood/childhood-dance-performance.webp" alt="Lakshmi dancing as a child" loading="lazy">
+            <img src="images/childhood/photo-02.webp" alt="A childhood dance memory" loading="lazy">
+            
+          </div>
+        </article>
+
+        <article class="life-milestone">
+          <span class="timeline-dot"></span>
+          <div class="timeline-year">SCHOOL DAYS · LITTLE UNIFORM, BIG DREAMS</div>
+          <div class="timeline-copy"><h3>Off to school, with the world ahead</h3><p>School bags, uniforms, new lessons and memories that would stay long after the final bell.</p></div>
+          <div class="timeline-photo-strip">
+            <img src="images/childhood/school-uniform-new.webp" alt="Lakshmi in her school uniform" loading="lazy">
+        
+          </div>
+        </article>
+
+        <article class="life-milestone">
+          <span class="timeline-dot"></span>
+          <div class="timeline-year">COLLEGE YEARS · FRIENDSHIPS & DISCOVERY</div>
+          <div class="timeline-copy"><h3>New friends, new stories</h3><p>College brought a circle of friends, unforgettable days and memories made between classes and adventures.</p></div>
+          <div class="timeline-photo-strip">
+            <img src="images/college/photo-06.webp" alt="Lakshmi with her college friends" loading="lazy">
+            <img src="images/college/photo-07.webp" alt="A college friends group photo" loading="lazy">
+            <img src="images/college/photo-18.webp" alt="A college friendship memory" loading="lazy">
+          </div>
+        </article>
+
+        <article class="life-milestone">
+          <span class="timeline-dot"></span>
+          <div class="timeline-year">GRADUATION · SHE DID IT</div>
+          <div class="timeline-copy"><h3>One chapter completed. Many more to come.</h3><p>All the effort, late nights and little steps led to a moment worth celebrating. A graduate!</p></div>
+          <div class="timeline-photo-strip">
+            <img src="images/achievements/bsc-degree-01.webp" alt="Lakshmi in her BSc graduation attire on campus" loading="lazy">
+            <img src="images/achievements/bsc-degree-02.webp" alt="Lakshmi celebrating her BSc graduation" loading="lazy">
+            <img src="images/achievements/bsc-degree-03.webp" alt="Lakshmi with her BSc graduation medals and certificate" loading="lazy">
+          </div>
+        </article>
+
+        <article class="life-milestone">
+          <span class="timeline-dot"></span>
+          <div class="timeline-year">BANGALORE · FIRST JOB AT FLOCCO</div>
+          <div class="timeline-copy"><h3>Her career story begins</h3><p>A new city, her first professional chapter at Flocco, and the confidence that comes with stepping into the working world.</p></div>
+          <figure class="timeline-photo timeline-photo-flocco">
+            <img src="images/flocco/bangalore-team.webp" alt="Lakshmi with her Flocco colleagues in Bangalore" loading="lazy">
+            <figcaption>Flocco · Bangalore — a new chapter, a lovely team.</figcaption>
+          </figure>
+        </article>
+
+        <article class="life-milestone">
+          <span class="timeline-dot"></span>
+          <div class="timeline-year">THE FAREWELL · INDIA TO THE WORLD</div>
+          <div class="timeline-copy"><h3>One last family hug before take-off</h3><p>Goodbyes at the airport, proud smiles and a family sending their girl off to chase a bigger dream.</p></div>
+          <div class="timeline-photo"><img src="images/uk/last_hug.webp" alt="Lakshmi with her family at the airport before her UK journey" loading="lazy"></div>
+        </article>
+      </div>
+
+      <section class="flight-transition" aria-label="Journey from India to the United Kingdom">
+        <div class="flight-heading">
+          <span class="flight-eyebrow">A JOURNEY BEYOND BORDERS</span>
+          <h2>One flight.<br><em>A thousand new possibilities.</em></h2>
+          <p>Some journeys take us far from home, but closer to our dreams.</p>
+        </div>
+        <div class="flight-card">
+          <div class="flight-map">
+            <span class="map-star star-one">✦</span><span class="map-star star-two">✧</span><span class="map-star star-three">✦</span>
+            <svg viewBox="0 0 600 250" preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="An animated airplane travelling from India to the United Kingdom">
+              <defs><linearGradient id="flightGradient"><stop offset="0%" stop-color="#b97978"/><stop offset="100%" stop-color="#c7a9c8"/></linearGradient></defs>
+              <path d="M 105 180 Q 300 -35 495 85" fill="none" stroke="url(#flightGradient)" stroke-width="2" stroke-dasharray="5 8" stroke-linecap="round" opacity=".9"/>
+              <circle cx="105" cy="180" r="7" fill="#b97978"/><circle cx="105" cy="180" r="15" fill="none" stroke="#b97978" opacity=".35"/>
+              <circle cx="495" cy="85" r="7" fill="#b97978"/><circle cx="495" cy="85" r="15" fill="none" stroke="#b97978" opacity=".35"/>
+              <g class="flight-plane"><path d="M -18 -5 L -3 -5 L 5 -17 L 10 -17 L 7 -5 L 19 -2 L 19 2 L 7 5 L 10 17 L 5 17 L -3 5 L -18 5 L -13 0 Z" fill="#b97978" stroke="#fffdfa" stroke-width=".6"><animateMotion dur="7s" repeatCount="indefinite" rotate="auto" path="M 105 180 Q 300 -35 495 85"/></path></g>
+            </svg>
+            <div class="flight-location india-location"><strong>INDIA,Chennai 🇮🇳</strong><span>Where it all began</span></div>
+            <div class="flight-location uk-location"><strong>UNITED KINGDOM 🇬🇧</strong><span>Where new dreams begin</span></div>
+          </div>
+          <div class="flight-message">
+            <span>✈ A NEW CHAPTER</span>
+            <h3>From home to a whole new world</h3>
+            <p>Leaving familiar places, embracing new challenges and finding the courage to start again. The journey is just as beautiful as the destination.</p>
+          </div>
+        </div>
+        <div class="flight-bottom"><span>NEW COUNTRY</span><i></i><span>NEW EXPERIENCES</span><i></i><span>NEW MEMORIES</span></div>
+      </section>
+
+      <div class="life-timeline timeline-after-flight">
+        <article class="life-milestone">
+          <span class="timeline-dot"></span>
+          <div class="timeline-year">UK · A NEW ACADEMIC MILESTONE</div>
+          <div class="timeline-copy"><h3>Another graduation, another dream achieved</h3><p>A proud new milestone abroad — proof that courage and hard work can take her places.</p></div>
+          <div class="timeline-photo-strip">
+            <img src="images/achievements/mba-degree-01.webp" alt="Lakshmi in her MBA graduation portrait in the UK" loading="lazy">
+            <img src="images/achievements/mba-degree-02.webp" alt="Lakshmi at her MBA graduation ceremony in the UK" loading="lazy">
+          </div>
+        </article>
+
+        <article class="life-milestone">
+          <span class="timeline-dot"></span>
+          <div class="timeline-year">UK · BUILDING HER OWN PATH</div>
+          <div class="timeline-copy"><h3>Work, growth and a life of her own</h3><p>New responsibilities, new people and the everyday courage of building a future far from home.</p></div>
+          <figure class="timeline-photo-flocco timeline-photo-uk-work">
+            <img src="images/uk/uk-work-team.webp" alt="Lakshmi with her colleagues at work in the UK" loading="lazy">
+            <figcaption>A new team, new experiences and another chapter to remember</figcaption>
+          </figure>
+        </article>
+
+        <article class="life-milestone">
+          <span class="timeline-dot"></span>
+          <div class="timeline-year">A MAGICAL NIGHT · THE AURORA</div>
+          <div class="timeline-copy"><h3>Under a sky painted with northern lights</h3><p>One of those once-in-a-lifetime sights — a reminder that the world is full of beautiful surprises.</p></div>
+          <div class="timeline-photo"><img src="images/adventures/numbered-03.webp" alt="Lakshmi beneath the Aurora Borealis" loading="lazy"></div>
+        </article>
+
+        <article class="life-milestone">
+          <span class="timeline-dot"></span>
+          <div class="timeline-year">TO BE CONTINUED · THE BEST IS STILL AHEAD</div>
+          <div class="timeline-copy"><h3>This is only part of her story</h3><p>More places to see, more dreams to chase, more people to love and more beautiful chapters waiting to be written.</p></div>
+        </article>
+      </div>
+    </section>
+
+
+    <section class="thirty-section section reveal" id="thirty">
+      <div class="thirty-content">
+        <p class="section-label">A SPECIAL PUBLIC SERVICE ANNOUNCEMENT</p>
+        <span class="thirty-warning">⚠️ TIME IS RUNNING OUT ⚠️</span>
+        <h2>Oh no, Lakshmi…<br><em>30 is getting closer.</em></h2>
+        <p class="thirty-lead">The calendar has been acting suspicious lately. Your twenties are preparing to leave the group chat.</p>
+
+        <div class="thirty-symptoms">
+          <p class="symptoms-title">EARLY WARNING SIGNS DETECTED:</p>
+          <ul>
+            <li>Your knees have started making sound effects.</li>
+            <li>“Let's cancel, I'm tired” is becoming your favourite plan.</li>
+            <li>You need three business days to recover from one night out.</li>
+            <li>Your childhood photos are now officially historical records.</li>
+            <li>You say “kids these days” and accidentally mean it.</li>
+          </ul>
+        </div>
+
+        <div class="thirty-teaser">
+          <p class="teaser-kicker">BUT THE WORST IS YET TO COME…</p>
+          <h3>Are you ready to meet<br><em>your future self?</em></h3>
+          <p>One button. One countdown. One very questionable glimpse into the future.</p>
+          <span class="thirty-disclaimer">☠️ JUMPSCARE WARNING · FRIENDSHIP MAY NOT SURVIVE</span>
+          <button class="primary-button thirty-reveal-button" id="thirtyRevealButton">I'M BRAVE ENOUGH — SHOW ME <span>↗</span></button>
+        </div>
+
+        <div class="thirty-reveal-stage" id="thirtyRevealStage" aria-live="polite" hidden>
+          <p class="countdown-label" id="thirtyCountdown">THE FUTURE IS LOADING…</p>
+          <div class="thirty-portrait-wrap" id="thirtyPortraitWrap" hidden>
+            <img id="thirtyPortrait" src="images/lakshmi-elderly.jpg" alt="A funny elderly future version of Lakshmi Priya">
+            <div class="portrait-caption">BREAKING NEWS</div>
+          </div>
+          <p class="thirty-punchline" id="thirtyPunchline" hidden>LAKSHMI HAS OFFICIALLY BECOME A VINTAGE EDITION. 😂</p>
+          <p class="thirty-photo-note" id="thirtyPhotoNote" hidden>Add her funny elderly portrait as <code>images/lakshmi-elderly.jpg</code> to complete the surprise.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="wish-section section reveal" id="wish">
+      <div class="wish-confetti" id="wishConfetti" aria-hidden="true"></div>
+      <p class="section-label">05 — MAKE A WISH</p>
+      <h2>Close your eyes.<br><em>Wish for something wonderful.</em></h2>
+      <p class="muted">When you're ready, make a wish and blow out your candles.</p>
+      <div class="cake-area">
+        <div class="wish-balloons" aria-hidden="true">
+          <span class="wish-balloon balloon-rose"></span>
+          <span class="wish-balloon balloon-sand"></span>
+          <span class="wish-balloon balloon-plum"></span>
+          <span class="wish-balloon balloon-blush"></span>
+        </div>
+        <div class="wish-stars">✧ &nbsp; ✦ &nbsp; ✧</div>
+        <div class="candles" id="candles">
+          <button class="candle" aria-label="Blow out candle one"><span class="flame"></span><i></i></button>
+          <button class="candle" aria-label="Blow out candle two"><span class="flame"></span><i></i></button>
+          <button class="candle" aria-label="Blow out candle three"><span class="flame"></span><i></i></button>
+        </div>
+        <div class="cake"><div class="icing"></div><div class="cake-detail"></div></div>
+        <div class="cake-plate"></div>
+      </div>
+      <button class="primary-button" id="blowButton">Blow out the candles <span>♡</span></button>
+      <p class="wish-result" id="wishResult" aria-live="polite"></p>
+    </section>
+
+    <section class="friendship-note section reveal" id="friendship-note">
+      <div class="friendship-note-inner">
+        <p class="section-label">A NOTE BEFORE WE END</p>
+        <h2>To My Favourite<br><em>Digital Roomie.</em></h2>
+        <div class="friendship-note-copy">
+          <p>Who would've thought that a Facebook friendship, or a friend-of-a-friend connection, would turn into something this special?</p>
+          <p>Even though we've always lived miles apart, you've never once made me feel that distance. Back then, we were practically digital roomies! You were always there for me, always just one call away.</p>
+          <p>From playing countless games together to listening to you explain your favourite anime scenes, sometimes scene by scene (yes, I remember!), we've collected so many little memories.</p>
+          <p>Even though you're younger than me, I genuinely feel that you have taught me so much. Your values, the way you treat people, and the way you see life have made me learn a lot from you.</p>
+          <p>You're my safe place, and I'm genuinely thankful to have you in my life.</p>
+          <p>We've lived in different places, across different countries, but I know our friendship will never be separated by distance. What I value most is the mutual respect, understanding, and comfort we've always shared.</p>
+          <p>I wish you nothing but the best. I hope life brings you all the happiness, opportunities, and beautiful experiences you deserve. Go wherever you want, chase whatever makes you happy, and collect countless beautiful memories along the way.</p>
+          <p>And I really hope I get to be part of some of those memories too. I hope we get to make many more together, in person, very soon.</p>
+          <p class="friendship-note-signoff">Thank you for being you. And thank you for being in my life. <span>♡</span></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="letters section reveal" id="letter">
+      <p class="section-label">07 — OPEN WHEN YOU NEED A SMILE</p>
+      <h2>A few little reminders<br><em>for your pocket.</em></h2>
+      <div class="letter-grid">
+        <button class="letter-card" data-letter="You are stronger than the days that feel difficult. Take a breath, give yourself some grace, and remember how much good you bring into this world.">01 <span>Open when life feels heavy</span><b>↗</b></button>
+        <button class="letter-card" data-letter="I hope you never forget how special you are. The world is better with your laugh in it. Keep shining in your own way.">02 <span>Open when you doubt yourself</span><b>↗</b></button>
+        <button class="letter-card" data-letter="Consider this your reminder that you have a friend cheering for you, always. Sending you the biggest virtual hug.">03 <span>Open when you need a hug</span><b>↗</b></button>
+      </div>
+      <div class="letter-reveal" id="letterReveal" aria-live="polite">Choose an envelope. A little note is waiting inside.</div>
+    </section>
+
+    <section class="finale section reveal" id="finale">
+      <div class="finale-flower">✳</div>
+      <p class="section-label">08 — ONE LAST THING</p>
+      <h2>May this year be<br><em>kind to you.</em></h2>
+      <p class="finale-copy">More laughter. More spontaneous adventures. More reasons to be proud of yourself. More moments that make your heart feel full.</p>
+      <p class="finale-name">Happy Birthday, Lakshmi Priya.</p>
+      <p class="finale-sign">With lots of love, always ♡</p>
+      <button class="restart-button" id="restartButton">↺ Start the little adventure again</button>
+      <div class="footer-note">MADE ESPECIALLY FOR YOU · WITH LOVE</div>
+    </section>
+  </main>
+
+
+  <div class="album-modal" id="albumModal" role="dialog" aria-modal="true" aria-labelledby="albumTitle">
+    <div class="album-modal-panel">
+      <div class="album-modal-head"><div><span class="section-label">A COLLECTION OF MOMENTS</span><h2 id="albumTitle">Album</h2></div><button class="album-close" id="albumClose" aria-label="Close album">×</button></div>
+      <div class="album-photo-grid" id="albumPhotoGrid"></div>
+      <p class="album-empty" id="albumEmpty" hidden>Add photos to this album's folder. See README for the folder names and filenames.</p>
+    </div>
+  </div>
+
+  <div class="achievement-reveal" id="achievementReveal" role="dialog" aria-modal="true" aria-labelledby="achievementRevealTitle" aria-hidden="true">
+    <div class="achievement-reveal-panel">
+      <button class="achievement-close" id="achievementClose" aria-label="Close achievement">×</button>
+      <p class="achievement-kicker">THE MOST PRESTIGIOUS AWARD</p>
+      <div class="achievement-trophy" aria-hidden="true">🏆</div>
+      <p class="achievement-award">LIFETIME ACHIEVEMENT AWARD</p>
+      <p class="achievement-category">CATEGORY: BEST FRIENDSHIP DECISION</p>
+      <div class="achievement-photo-frame">
+        <img src="images/achievements/ashiq-greatest-achievement.webp" alt="Ashiq, Lakshmi's greatest achievement">
+        <span>THE LEGEND HIMSELF</span>
+      </div>
+      <h2 id="achievementRevealTitle">Congratulations, Lakshmi!</h2>
+      <p class="achievement-main-line">You got <em>ME</em> as your friend.</p>
+      <p class="achievement-subline">Out of all the people in the world, you somehow managed to get the premium package. Lucky you. 😂</p>
+      <div class="achievement-perks">
+        <p>YOUR PRIZE INCLUDES:</p>
+        <ul>
+          <li>Unlimited access to my legendary advice (requested or not).</li>
+          <li>Lifetime membership in my nonsense.</li>
+          <li>Exclusive access to the world's most humble friend.</li>
+          <li>No refunds. No replacements. No cancellation policy.</li>
+        </ul>
+      </div>
+      <p class="achievement-signoff">You're welcome. Try not to get emotional. ♡</p>
+
+      <button class="achievement-scroll-button" id="achievementScrollButton" type="button" hidden>
+        ↓ Scroll down for another achievement
+      </button>
+
+      <section class="graduation-gallery" id="graduationGallery" aria-label="Graduation memories">
+        <p class="graduation-gallery-kicker">ANOTHER MILESTONE TO CELEBRATE</p>
+        <h3>Look at you, <em>graduate!</em></h3>
+        <p class="graduation-gallery-intro">All the hard work, all the little steps — and a moment worth remembering.</p>
+        <div class="graduation-photo-grid">
+          <figure><img src="images/achievements/graduation-01.webp" alt="Lakshmi Priya at her graduation"><figcaption>A moment to be proud of</figcaption></figure>
+          <figure><img src="images/achievements/graduation-02.webp" alt="Lakshmi Priya walking at her graduation ceremony"><figcaption>The walk across the stage</figcaption></figure>
+          <figure><img src="images/achievements/graduation-03.webp" alt="Lakshmi Priya celebrating her graduation"><figcaption>You made it. ♡</figcaption></figure>
+          <figure><img src="images/achievements/graduation-04.webp" alt="Lakshmi at an academic ceremony in India"><figcaption>Another proud milestone</figcaption></figure>
+          <figure><img src="images/achievements/graduation-05.webp" alt="Lakshmi at her UK graduation"><figcaption>A new chapter, a new achievement</figcaption></figure>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <div class="photo-viewer" id="photoViewer" role="dialog" aria-modal="true" aria-label="Photo preview">
+    <button class="album-close viewer-close" id="viewerClose" aria-label="Close photo">×</button><img id="viewerPhoto" alt="Selected memory">
+  </div>
+
+  <div class="modal" id="memoryModal" role="dialog" aria-modal="true" aria-labelledby="modalText">
+    <div class="modal-panel"><button class="modal-close" id="modalClose" aria-label="Close">×</button><span>♡ A LITTLE MEMORY</span><p id="modalText"></p></div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
