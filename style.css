@@ -636,6 +636,58 @@ body.purple::after {
 }
 .album-cover.has-photos .album-symbol { display: none; }
 
+/* FINAL FIX: Always-visible achievement close button */
+
+.achievement-reveal {
+  position: fixed !important;
+  inset: 0;
+  z-index: 1200;
+  overflow-y: auto;
+}
+
+.achievement-reveal-panel {
+  position: relative;
+  width: min(560px, 100%);
+  max-height: calc(100dvh - 32px);
+  overflow-y: auto;
+  margin: auto;
+}
+
+.achievement-close {
+  position: fixed !important;
+  top: max(16px, env(safe-area-inset-top)) !important;
+  right: max(16px, env(safe-area-inset-right)) !important;
+
+  z-index: 1300 !important;
+
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+
+  width: 44px !important;
+  height: 44px !important;
+
+  border: 1px solid #d8c5bd !important;
+  border-radius: 50% !important;
+
+  background: #fffdfa !important;
+  color: #292824 !important;
+
+  font-size: 28px !important;
+  cursor: pointer;
+  box-shadow: 0 4px 18px rgba(0,0,0,.2);
+}
+
+body.purple .achievement-close {
+  background: #e7cda4 !important;
+  color: #171126 !important;
+}
+
+.achievement-close:hover {
+  transform: scale(1.08);
+}
+
+
 @media (hover: hover) {
   .album-card:hover .album-cover img { -webkit-filter: none; filter: none; }
 }
