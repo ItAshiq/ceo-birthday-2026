@@ -508,3 +508,20 @@ body.purple::after {
 @media (prefers-reduced-motion: reduce) {
   body.purple::before, body.purple::after { animation: none; }
 }
+/* Black-and-white chapter collages */
+.album-card .album-cover { display: flex; gap: 3px; border-radius: 10px; }
+.album-card .album-cover img {
+  flex: 1;
+  min-width: 0;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 25%;
+  -webkit-filter: grayscale(1);
+  filter: grayscale(1);
+  transition: filter .5s, transform .5s;
+}
+.album-cover.has-photos .album-symbol { display: none; }
+
+@media (hover: hover) {
+  .album-card:hover .album-cover img { -webkit-filter: none; filter: none; }
+}
