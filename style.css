@@ -278,3 +278,48 @@
 .friendship-note-copy .friendship-note-signoff{font:italic 21px/1.6 'Playfair Display',serif;color:var(--ink);margin-top:28px;}
 .friendship-note-signoff span{color:var(--rose);padding-left:3px;}
 @media(max-width:700px){.friendship-note{padding-top:82px;padding-bottom:90px;}.friendship-note h2{font-size:clamp(39px,10vw,54px);margin-bottom:26px;}.friendship-note-copy{font-size:13px;line-height:1.9;padding-left:18px;}}
+/* ===== Stable, elegant photo loading ===== */
+.section h2 { overflow-wrap: normal; text-wrap: balance; }
+
+/* Every frame reserves its space, so nothing jumps when a photo arrives */
+.life-journey .timeline-photo img,
+.life-journey .timeline-photo-flocco img {
+  width: 100%;
+  height: auto;
+  max-height: none;
+  aspect-ratio: 4 / 3;
+  object-fit: contain;   /* whole photo, no cropping */
+  background-color: #f1ece5;
+}
+.life-journey .timeline-photo-strip img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+}
+.album-photo-grid img,
+.album-photo-grid video {
+  height: auto;
+  aspect-ratio: 1;
+}
+.album-photo-grid video { object-fit: contain; }
+
+/* A lone last photo gets a wide frame on phones */
+.life-journey .timeline-photo-strip img:last-child:nth-child(odd) { aspect-ratio: 4 / 3; }
+
+@media (min-width: 700px) {
+  .life-journey .timeline-photo-strip img:last-child:nth-child(odd):not(:only-child) {
+    grid-column: auto;
+    aspect-ratio: 3 / 4;
+  }
+}
+
+/* Soft shimmer, then fade in */
+img.is-loading {
+  background: linear-gradient(100deg, #eee6df 35%, #f9f5f1 50%, #eee6df 65%);
+  background-size: 250% 100%;
+  animation: shimmer 1.3s linear infinite;
+}
+img.is-loaded { animation: photoIn .6s ease both; }
+@keyframes shimmer { from { background-position: 100% 0; } to { background-position: -50% 0; } }
+@keyframes photoIn { from { opacity: 0; } to { opacity: 1; } }
