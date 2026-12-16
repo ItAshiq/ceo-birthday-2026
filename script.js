@@ -302,3 +302,16 @@ new MutationObserver(changes => {
     if (node.tagName === 'IMG') softLoad(node);
   }));
 }).observe(albumPhotoGrid, { childList: true });
+// Purple theme toggle, remembered on this device
+const themeButton = $('themeToggle');
+function setPurple(on) {
+  document.body.classList.toggle('purple', on);
+  themeButton.setAttribute('aria-pressed', on);
+  themeButton.querySelector('span').textContent = on ? 'Rose' : 'Purple';
+}
+try { setPurple(localStorage.getItem('theme') === 'purple'); } catch (e) {}
+themeButton.addEventListener('click', () => {
+  const on = !document.body.classList.contains('purple');
+  setPurple(on);
+  try { localStorage.setItem('theme', on ? 'purple' : 'rose'); } catch (e) {}
+});
