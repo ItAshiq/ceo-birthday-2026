@@ -324,3 +324,27 @@ img.is-loaded { animation: photoIn .6s ease both; }
 @keyframes shimmer { from { background-position: 100% 0; } to { background-position: -50% 0; } }
 @keyframes photoIn { from { opacity: 0; } to { opacity: 1; } }
 .life-journey .life-milestone img { cursor: zoom-in; }
+/* Timeline photos keep their natural shape */
+#journey .timeline-photo-strip {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 10px;
+}
+#journey .timeline-photo-strip img,
+#journey .timeline-photo img,
+#journey .timeline-photo-flocco img {
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: 360px;
+  aspect-ratio: auto;
+  object-fit: contain;
+}
+/* Frames hug the photo instead of leaving empty sides */
+#journey .timeline-photo,
+#journey .timeline-photo-flocco {
+  width: fit-content;
+  max-width: 100%;
+}
