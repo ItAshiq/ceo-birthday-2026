@@ -252,40 +252,6 @@ $('restartButton').addEventListener('click', () => {
   }
 });
 
-// Optional ambient sound: browser audio is not started automatically.
-// The toggle provides a tiny Web Audio chime loop while the page is open.
-let audioContext = null, oscillator = null, gain = null, soundOn = false, soundTimer = null;
-$('musicToggle').addEventListener('click', () => {
-  if (!soundOn) {
-    const AudioCtx = window.AudioContext || window.webkitAudioContext;
-    if (!AudioCtx) { $('musicToggle').querySelector('span').textContent = 'Not supported'; return; }
-    audioContext = new AudioCtx();
-    gain = audioContext.createGain();
-    gain.gain.value = 0.012;
-    gain.connect(audioContext.destination);
-    soundOn = true;
-    $('musicToggle').querySelector('span').textContent = 'Sound on';
-    const notes = [523.25, 659.25, 783.99, 659.25];
-    let n = 0;
-    const playNote = () => {
-      if (!soundOn) return;
-      oscillator = audioContext.createOscillator();
-      oscillator.type = 'sine';
-      oscillator.frequency.value = notes[n++ % notes.length];
-      oscillator.connect(gain);
-      oscillator.start();
-      oscillator.stop(audioContext.currentTime + 0.22);
-      soundTimer = setTimeout(playNote, 850);
-    };
-    playNote();
-  } else {
-    soundOn = false;
-    clearTimeout(soundTimer);
-    if (audioContext) audioContext.close();
-    audioContext = null;
-    $('musicToggle').querySelector('span').textContent = 'Sound off';
-  }
-});
 //claude_code
 // Shimmer while a photo loads, then fade it in
 function softLoad(img) {
