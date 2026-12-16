@@ -655,7 +655,7 @@ body.purple::after {
 
 .achievement-close {
   position: fixed !important;
-  top: max(16px, env(safe-area-inset-top)) !important;
+  top: max(30px, env(safe-area-inset-top)) !important;
   right: max(16px, env(safe-area-inset-right)) !important;
 
   z-index: 1300 !important;
