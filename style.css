@@ -323,3 +323,4 @@ img.is-loading {
 img.is-loaded { animation: photoIn .6s ease both; }
 @keyframes shimmer { from { background-position: 100% 0; } to { background-position: -50% 0; } }
 @keyframes photoIn { from { opacity: 0; } to { opacity: 1; } }
+.life-journey .life-milestone img { cursor: zoom-in; }
