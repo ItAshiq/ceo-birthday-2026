@@ -70,8 +70,17 @@ if (achievementScrollButton && graduationGallery) {
 }
 function closeAchievementReveal() {
   if (!achievementReveal) return;
+
   achievementReveal.classList.remove('open');
   achievementReveal.setAttribute('aria-hidden', 'true');
+
+  // Reset modal scroll position
+  const panel = achievementReveal.querySelector(
+    '.achievement-reveal-panel'
+  );
+
+  if (panel) panel.scrollTop = 0;
+
   document.body.style.overflow = '';
 }
 if (achievementClose) achievementClose.addEventListener('click', closeAchievementReveal);
