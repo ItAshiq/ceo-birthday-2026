@@ -301,23 +301,4 @@ document.querySelectorAll('.album-card').forEach(card => {
     cover.insertBefore(img, cover.querySelector('.album-symbol'));
   });
 });
-// Three-photo collage on each chapter card
-const coverPhotos = {
-  achievements: ['bsc-degree-01.webp', 'mba-degree-01.webp', 'graduation-01.webp']
-};
 
-document.querySelectorAll('.album-card').forEach(card => {
-  const name = card.dataset.album;
-  const cover = card.querySelector('.album-cover');
-  const files = coverPhotos[name] || albumData[name].files.slice(0, 3);
-  cover.querySelectorAll('img').forEach(img => img.remove());
-
-  files.forEach(file => {
-    const img = document.createElement('img');
-    img.alt = '';
-    img.addEventListener('load', () => cover.classList.add('has-photos'));
-    img.addEventListener('error', () => img.remove());
-    img.src = `images/${name}/${file}`;
-    cover.insertBefore(img, cover.querySelector('.album-symbol'));
-  });
-});
