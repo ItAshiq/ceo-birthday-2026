@@ -275,3 +275,19 @@ $('musicToggle').addEventListener('click', () => {
     $('musicToggle').querySelector('span').textContent = 'Sound off';
   }
 });
+//claude_code
+// Shimmer while a photo loads, then fade it in
+function softLoad(img) {
+  if (img.complete && img.naturalWidth) return;
+  img.classList.add('is-loading');
+  img.addEventListener('load', () => img.classList.replace('is-loading', 'is-loaded'), { once: true });
+  img.addEventListener('error', () => img.classList.remove('is-loading'), { once: true });
+}
+document.querySelectorAll('main img, .achievement-reveal img').forEach(softLoad);
+
+// Album photos are created on click, so watch for them
+new MutationObserver(changes => {
+  changes.forEach(change => change.addedNodes.forEach(node => {
+    if (node.tagName === 'IMG') softLoad(node);
+  }));
+}).observe(albumPhotoGrid, { childList: true });
