@@ -211,7 +211,18 @@ $('blowButton').addEventListener('click', () => {
   $('blowButton').textContent = 'Your wish is on its way ♡';
   launchWishConfetti();
 });
-
+// Tap a timeline photo to see it large
+document.querySelectorAll('.life-journey .life-milestone img').forEach(img => {
+  img.tabIndex = 0;
+  img.setAttribute('role', 'button');
+  img.addEventListener('click', () => openPhoto(img.src));
+  img.addEventListener('keydown', e => {
+    if (e.key === 'Enter' || e.key === ' ') {
+      e.preventDefault();
+      openPhoto(img.src);
+    }
+  });
+});
 // Letter cards
 document.querySelectorAll('.letter-card').forEach(card => {
   card.addEventListener('click', () => {
