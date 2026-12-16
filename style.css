@@ -391,3 +391,120 @@ img.is-loaded { animation: photoIn .6s ease both; }
     text-align: center;
   }
 }
+/* ===== Purple glass theme ===== */
+.top-actions { display: flex; gap: 8px; }
+
+body.purple {
+  --paper: #171126; --ink: #f8f1eb; --muted: #c5b5ce; --rose: #d6b77e;
+  --line: rgba(255,255,255,.2);
+  background: #171126;
+}
+.purple .ambient { opacity: .35; }
+.purple .ambient-one { background: #a78acb; }
+.purple .ambient-two { background: #493253; }
+
+/* Sections and soft plum glows */
+.purple .section { background: transparent; color: var(--ink); }
+.purple :is(.hero, .memories, .wish-section, .finale) {
+  background: radial-gradient(circle, #493253, #171126 70%);
+}
+
+/* Headings */
+.purple :is(h1, h2, h3, .hero-kicker) { font-family: 'Cormorant Garamond', serif; }
+.purple :is(h2, h3) { color: var(--ink); }
+.purple :is(h1 em, h2 em, h3 em, .achievement-main-line em) { color: #e7cda4; }
+
+/* Text that was dark in the rose theme */
+.purple :is(.intro-text, .friendship-note-copy, .finale-copy, .timeline-copy p, .thirty-symptoms ul,
+  .achievement-subline, .achievement-perks ul, .achievement-main-line, .graduation-gallery-intro,
+  .timeline-photo-flocco figcaption, .graduation-photo-grid figcaption) { color: var(--muted); }
+.purple :is(.thirty-disclaimer, .achievement-kicker, .achievement-perks > p, .symptoms-title, .teaser-kicker) { color: #d6b77e; }
+
+/* Smoky glass */
+body.purple :is(.intro-grid, .album-card, .timeline-copy, .flight-card, .flight-location, .thirty-symptoms, .thirty-teaser,
+  .thirty-warning, .friendship-note-inner, .letter-card, .letter-reveal, .achievement-perks, .graduation-photo-grid figure,
+  .achievement-photo-frame, .timeline-photo, .timeline-photo-flocco, .music-toggle),
+body.purple #journey .timeline-copy {
+  background: linear-gradient(145deg, rgba(255,255,255,.13), rgba(255,255,255,.035));
+  border: 1px solid rgba(255,255,255,.2);
+  border-radius: 18px;
+  -webkit-backdrop-filter: blur(18px);
+  backdrop-filter: blur(18px);
+  box-shadow: 0 20px 50px rgba(0,0,0,.2);
+}
+.purple .intro-grid, .purple .friendship-note-inner { padding: 28px 22px; }
+.purple .music-toggle { border-radius: 999px; }
+.purple :is(.album-modal-panel, .achievement-reveal-panel) {
+  background: #241a35; color: var(--ink); border-radius: 18px;
+}
+.purple .achievement-close { background: #3a2b4d; color: var(--ink); }
+.purple .hero-editorial .hero-stamp { background: #2c2039; border-color: #d6b77e; }
+
+/* Gold buttons and timeline glow */
+.purple :is(.primary-button, .achievement-scroll-button) {
+  background: linear-gradient(135deg, #e7cda4, #d6b77e);
+  color: #171126; border: 0; border-radius: 999px;
+}
+.purple .life-timeline::before {
+  background: linear-gradient(transparent, #d6b77e, #a78acb, #d6b77e, transparent);
+  box-shadow: 0 0 15px #d6b77e66;
+}
+.purple .timeline-dot { background: #e7cda4; border-color: #2c2039; box-shadow: 0 0 18px #e7cda4; }
+
+@media (hover: hover) {
+  body.purple :is(.album-card, .timeline-copy, .letter-card) { transition: transform .4s, border-color .4s; }
+  body.purple :is(.album-card, .timeline-copy, .letter-card):hover {
+    transform: translateY(-6px); border-color: #d6b77e99;
+  }
+}/* ===== Purple theme: luxe aurora background ===== */
+body.purple {
+  background: #120b1f;
+  isolation: isolate;
+}
+.purple .ambient { display: none; }
+
+body.purple::before,
+body.purple::after {
+  content: "";
+  position: fixed;
+  z-index: -1;
+  pointer-events: none;
+}
+
+/* Silk-like colour glows */
+body.purple::before {
+  inset: -20%;
+  background:
+    radial-gradient(ellipse 45% 35% at 18% 22%, rgba(124,77,190,.55), transparent 70%),
+    radial-gradient(ellipse 40% 30% at 85% 30%, rgba(160,72,140,.35), transparent 70%),
+    radial-gradient(ellipse 55% 35% at 70% 85%, rgba(91,55,160,.5), transparent 70%),
+    radial-gradient(ellipse 35% 25% at 20% 80%, rgba(214,183,126,.18), transparent 70%),
+    linear-gradient(160deg, #1d1033, #120b1f 50%, #1a0d27);
+  animation: aurora 20s ease-in-out infinite alternate;
+}
+
+/* A few gold specks */
+body.purple::after {
+  inset: 0;
+  background-repeat: no-repeat;
+  background-image:
+    radial-gradient(circle at 12% 18%, #f3dfb8 0 1px, rgba(231,205,164,.25) 3px, transparent 9px),
+    radial-gradient(circle at 82% 12%, #f3dfb8 0 1.5px, rgba(231,205,164,.2) 4px, transparent 12px),
+    radial-gradient(circle at 64% 38%, #fff 0 1px, transparent 4px),
+    radial-gradient(circle at 8% 55%, #e4d3ff 0 1px, rgba(201,174,240,.25) 4px, transparent 11px),
+    radial-gradient(circle at 92% 66%, #f3dfb8 0 1px, rgba(231,205,164,.25) 3px, transparent 9px),
+    radial-gradient(circle at 35% 76%, #fff 0 1px, transparent 4px),
+    radial-gradient(circle at 74% 91%, #e4d3ff 0 1.5px, rgba(201,174,240,.2) 5px, transparent 13px);
+  animation: glint 6s ease-in-out infinite alternate;
+}
+
+/* Let the background flow through every section */
+.purple :is(.hero, .intro, .gift-section, .memories, .life-journey, .thirty-section,
+  .wish-section, .friendship-note, .letters, .finale) { background: transparent; }
+
+@keyframes aurora { to { transform: translate3d(4%, -3%, 0) scale(1.08); } }
+@keyframes glint { from { opacity: .35; } to { opacity: .9; } }
+
+@media (prefers-reduced-motion: reduce) {
+  body.purple::before, body.purple::after { animation: none; }
+}
